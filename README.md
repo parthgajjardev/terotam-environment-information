@@ -6,6 +6,18 @@ This document provides details about the different environments for TeroTAM, Ban
 
 ## TeroTAM Environment Information
 
+### NEW EKS Infra Branches
+
+#### Production Environment
+- **Customer Portal EKS Infra**: `production/eproc-eks-infra`
+- **Vendor Portal EKS Infra**: `production/vendor-eks-infra`
+
+#### Sandbox Environment
+- **Customer Portal EKS Infra**: `sandbox/eproc-eks-infra`
+- **Vendor Portal EKS Infra**: `sandbox/vendor-eks-infra`
+
+### OLD
+
 ### Production Environment
 - **Vendor Portal**: `production/terotam`
 - **Customer Portal**: `production/terotam`
